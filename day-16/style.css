@@ -1,0 +1,58 @@
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit minmax(220px,1fr));
+    gap: 16px;
+    margin-bottom: 2rem;
+}
+
+img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.featured{
+    grid-column: span 2;
+}
+
+.body{
+    display: grid;
+    height: 100%;
+    grid-gap: 20px 20px;
+    grid-template-areas: "header header"
+                          "main aside"
+                          "footer footer"
+                        }
+
+.header{
+    background: blue;
+    grid-area: header;
+    padding: 4rem;
+    text-align: center;
+}
+
+
+.main{
+    background: red;
+    grid-gap: 20px 20px;
+    grid-area: main;
+    padding: 4rem;
+    text-align: center;
+}
+
+
+.aside{
+    background: green;
+    grid-area: aside;
+    padding: 4rem;
+    text-align: center;
+}
+
+
+.footer{
+    background: darkgoldenrod;
+    grid-area: footer;
+    padding: 4rem;
+    text-align: center;
+}
